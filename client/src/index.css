@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+:root {
+  --wf-bg: #faf7f2;
+  --wf-surface: #ffffff;
+  --wf-pine: #12352d;
+  --wf-terracotta: #e06d44;
+  --wf-sand: #efe9df;
+  --wf-mint: #e2efea;
+  --wf-muted: #5a6b65;
+  --wf-border: #e5dfd5;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--wf-bg);
+  color: var(--wf-pine);
+  margin: 0;
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.wayfare-card {
+  background-color: #ffffff;
+  border: 1px solid var(--wf-border);
+  border-radius: 22px;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease;
+}
+
+.wayfare-card:hover {
+  transform: translateY(-3px);
+  border-color: #cfc6b6;
+  box-shadow: 0 22px 45px -18px rgba(18, 53, 45, 0.14);
+}
+
+.btn-primary {
+  background-color: #12352d;
+  color: #faf7f2;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #1a473d;
+  box-shadow: 0 12px 26px -10px rgba(18, 53, 45, 0.45);
+}
+
+.btn-coral {
+  background-color: #e06d44;
+  color: #ffffff;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.btn-coral:hover {
+  background-color: #cc5c34;
+  box-shadow: 0 12px 26px -10px rgba(224, 109, 68, 0.45);
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: #12352d;
+  border: 1px solid var(--wf-border);
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  border-color: #12352d;
+  background-color: #faf7f2;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #efe9df 25%, #faf7f2 50%, #efe9df 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite linear;
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+.wayfare-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: #e5dfd5;
+  outline: none;
+}
+
+.wayfare-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #e06d44;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(18, 53, 45, 0.25);
+  cursor: pointer;
+}
